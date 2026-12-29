@@ -1,23 +1,23 @@
 # SXL Space для macOS
 
-**[Скачать SXL Space 0.7.7 (48) для Apple Silicon](https://github.com/AndySobol/sxl-space-updates/releases/download/v0.7.7/SXL-Space-arm64.zip)**
+**[Скачать SXL Space 0.7.8 (49) для Apple Silicon](https://github.com/AndySobol/sxl-space-updates/releases/download/v0.7.8/SXL-Space-arm64.zip)**
 
-[Описание выпуска и SHA-256](https://github.com/AndySobol/sxl-space-updates/releases/tag/v0.7.7) · [Все выпуски](https://github.com/AndySobol/sxl-space-updates/releases) · [SXL Studio](https://sxl-studio.com/)
+[Описание выпуска и SHA-256](https://github.com/AndySobol/sxl-space-updates/releases/tag/v0.7.8) · [Все выпуски](https://github.com/AndySobol/sxl-space-updates/releases) · [SXL Studio](https://sxl-studio.com/)
 
 Браузер для Mac с Apple Silicon и macOS 14 или новее. Для скачивания не нужна учётная запись GitHub.
 
-В версиях 0.7.5 и 0.7.6 откройте «Настройки → О программе → Проверить» и подтвердите установку.
+В версиях 0.7.5–0.7.7 откройте «Настройки → О программе → Проверить» и подтвердите установку.
 
 ## Установка и переход с 0.7.3 или 0.7.4
 
-Версии до 0.7.4 включительно проверяют старый канал. Один раз установите 0.7.7 вручную.
+Версии до 0.7.4 включительно проверяют старый канал. Один раз установите 0.7.8 вручную.
 
 1. Сохраните работу и закройте Space через ⌘Q. Если Space уже установлен, сохраните отдельную копию приложения.
 2. Скачайте **SXL-Space-arm64.zip** по ссылке выше. Сверьте контрольную сумму с описанием выпуска и распакуйте архив.
 3. Переместите SXL Space в «Программы» (`/Applications`), при необходимости заменив прежнюю версию. Запустите браузер оттуда.
 4. Откройте «Настройки → О программе» и проверьте номер сборки.
 
-Сборка 0.7.7 подписана локально (ad hoc) и не прошла нотариализацию Apple. macOS может ограничить запуск.
+Сборка 0.7.8 подписана локально (ad hoc) и не прошла нотариализацию Apple. macOS может ограничить запуск.
 
 ## Обновления через браузер
 
